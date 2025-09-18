@@ -1,0 +1,57 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Smythe&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="parent-div">
+      <img
+        id="title-img"
+        src="./images/title.png"
+        alt="the image of a hambuger with title of the restaurant"
+      />
+      <div id="item-list"></div>
+      <div id="order-box">
+        <div id="order-list">
+          <p id="your-order">Your order</p>
+        </div>
+        <div id="total-box">
+          <p id="total-price">Total Price:</p>
+          <p id="price-number">$26</p>
+        </div>
+      </div>
+      <button id="complete-btn">Complete Order</button>
+    </div>
+    <div id="success-info">
+      <p>Thanks, Your order is on its way!</p>
+    </div>
+
+    <div id="detail-form">
+      <p id="card-detail">Enter card details</p>
+      <form>
+        <input class="form-input" type="text" placeholder="Enter your name" />
+        <input
+          class="form-input"
+          type="text"
+          pattern="[a-zA-Z0-9]{8,}"
+          placeholder="Enter your card number"
+        />
+        <input
+          class="form-input"
+          type="text"
+          inputmode="numeric"
+          pattern="[0-9]{3}"
+          maxlength="3"
+          placeholder="Enter your CVV"
+        />
+        <button id="submit-btn" type="submit">Pay</button>
+      </form>
+    </div>
+    <script src="index.js" type="module"></script>
+  </body>
+</html>
