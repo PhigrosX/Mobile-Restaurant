@@ -1,29 +1,18 @@
-# 🍕 Restaurant Ordering App# 🍕 Restaurant Ordering App# 🍕 Restaurant Ordering App
-
-
+# 🍕 Restaurant Ordering App
 
 A modern restaurant ordering application built with vanilla JavaScript.
 
-
-
 ## 📸 PreviewA modern restaurant ordering application built with vanilla JavaScript.A modern restaurant ordering application built with vanilla JavaScript.
-
-
 
 ![Restaurant App Screenshot](./images/title.png)
 
-
-
 ## ✨ Features## 📸 Preview## 📸 Preview
-
-
 
 - 🍔 **Menu Display** - Showcase delicious food options (Pizza, Burger, Beer)
 
 - ➕ **Add Items** - Click buttons to add items to your cart
 
-- 🗑️ **Remove Items** - Remove unwanted items from your order![Restaurant App Screenshot](./images/title.png)![Restaurant App Screenshot](./images/title.png)
-
+- 🗑️ **Remove Items** - Remove unwanted items from your order![Restaurant App Screenshot](./images/title.png)
 - 💰 **Real-time Pricing** - Automatically calculate order total
 
 - 💳 **Checkout Process** - Complete payment form and order confirmation
@@ -32,11 +21,7 @@ A modern restaurant ordering application built with vanilla JavaScript.
 
 - ✅ **Order Confirmation** - Success page after payment completion## ✨ Features## ✨ Features
 
-
-
 ## 🛠️ Tech Stack
-
-
 
 - **HTML5** - Semantic markup and forms- 🍔 **Menu Display** - Showcase delicious food options (Pizza, Burger, Beer)- 🍔 **Menu Display** - Showcase delicious food options (Pizza, Burger, Beer)
 
@@ -52,7 +37,7 @@ A modern restaurant ordering application built with vanilla JavaScript.
 
 - 💰 **Real-time Pricing** - Automatically calculate order total- 💰 **Real-time Pricing** - Automatically calculate order total
 
-```
+```````
 
 Scrim-s02tj66/- 💳 **Checkout Process** - Complete payment form and order confirmation- 💳 **Checkout Process** - Complete payment form and order confirmation
 
@@ -222,11 +207,9 @@ npm run devnpm run dev
 
 ## 📄 License
 
-``````
+```````
 
 MIT License
-
-
 
 ## 🔧 Development Notes
 
@@ -234,27 +217,19 @@ MIT License
 
 ### Core Files
 
-
-
 - **`data.js`** - Contains all menu item data
 
-- **`index.js`** - Main JavaScript logic```bash```bash
+- **`index.js`** - Main JavaScript logic`bash`bash
 
 - **`index.css`** - Complete style definitions
 
 - **`index.html`** - Page structure and formsnpm run buildnpm run build
 
-
-
 ### Customization``````
-
-
 
 To modify menu items, edit the `data.js` file:
 
-
-
-```javascript### Preview Production Build### 预览生产版本
+```````javascript### Preview Production Build### 预览生产版本
 
 export default [
 
@@ -276,15 +251,14 @@ export default [
 
 ]
 
-```
+```````
 
 ## 🎯 Core Functionality## 🎯 主要功能说明
 
 ---
 
-
-
 ⭐ If this project helps you, please give it a Star!
+
 ### Menu System### 菜单系统
 
 - Dynamically loads menu data from `data.js`- 从 `data.js` 动态加载菜单数据
@@ -293,8 +267,6 @@ export default [
 
 - Real-time price display- 实时价格显示
 
-
-
 ### Shopping Cart### 购物车功能
 
 - Click add buttons to add items to cart- 点击添加按钮将商品加入购物车
@@ -302,8 +274,6 @@ export default [
 - Display order list and total price- 显示订单列表和总价
 
 - Support removing individual items- 支持移除单个商品
-
-
 
 ### Payment Flow### 支付流程
 
@@ -315,8 +285,6 @@ export default [
 
 4. Display order success confirmation4. 显示订单成功确认
 
-
-
 ### Animations### 动画效果
 
 - Button hover and click animations- 按钮悬停和点击动画
@@ -325,11 +293,7 @@ export default [
 
 - Modal fade in/out- 模态框的淡入淡出
 
-
-
 ## 🎨 Design Features## 🎨 设计特色
-
-
 
 - **Modern Interface** - Clean and beautiful design- **现代化界面** - 简洁美观的设计风格
 
@@ -339,11 +303,7 @@ export default [
 
 - **Brand Colors** - Consistent green theme- **品牌配色** - 统一的绿色主题色调
 
-
-
 ## 📱 Browser Compatibility## 📱 浏览器兼容性
-
-
 
 - Chrome 60+- Chrome 60+
 
@@ -353,31 +313,17 @@ export default [
 
 - Edge 79+- Edge 79+
 
-
-
 ## 🤝 Contributing## 🤝 贡献
-
-
 
 Issues and Pull Requests are welcome!欢迎提交 Issue 和 Pull Request！
 
-
-
 ## 📄 License## � 许可证
-
-
 
 MIT LicenseMIT License
 
-
-
 ## 🔧 Development Notes## 🔧 开发说明
 
-
-
 ### Core Files### 核心文件说明
-
-
 
 - **`data.js`** - Contains all menu item data- **`data.js`** - 包含所有菜单项数据
 
@@ -387,17 +333,11 @@ MIT LicenseMIT License
 
 - **`index.html`** - Page structure and forms- **`index.html`** - 页面结构和表单
 
-
-
 ### Customization### 自定义配置
-
-
 
 To modify menu items, edit the `data.js` file:要修改菜单项，请编辑 `data.js` 文件：
 
-
-
-```javascript```javascript
+`javascript`javascript
 
 export default [export default [
 
@@ -419,7 +359,7 @@ export default [export default [
 
 ]]
 
-``````
+```
 
 
 
@@ -428,3 +368,4 @@ export default [export default [
 
 
 ⭐ If this project helps you, please give it a Star!⭐ 如果这个项目对你有帮助，请给它一个 Star！
+```
